@@ -112,7 +112,7 @@
         "PostgreSQL",
         "SQLAlchemy"
       ],
-      "link": "https://github.com/EshenKate",
+      "link": "https://github.com/EshenKate/qr-attendance-system",
       "linkLabel": "View on GitHub"
     },
     {
@@ -124,8 +124,8 @@
         "HTML",
         "CSS"
       ],
-      "link": "https://github.com/EshenKate",
-      "linkLabel": "View on GitHub"
+      "link": "https://eshenkate.github.io/ite10-lessons-website/",
+      "linkLabel": "View Live Site"
     }
   ],
   "education": [
