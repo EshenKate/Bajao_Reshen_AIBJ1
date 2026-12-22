@@ -1,8 +1,8 @@
 # JSON-Driven Personal Portfolio Website
 
 **Author:** Reshen Kate B. Bajao — IT 110, Section AIBJ1 (GitHub: EshenKate)
-**Repository:** https://github.com/EshenKate/bajao-reshen-portfolio
-**Live Site:** https://eshenkate.github.io/bajao-reshen-portfolio/
+**Repository:** https://github.com/EshenKate/Bajao_Reshen_AIBJ1
+**Live Site:** https://eshenkate.github.io/Bajao_Reshen_AIBJ1/
 
 ## Description
 
