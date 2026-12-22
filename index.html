@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website built with HTML, CSS, JavaScript and JSON.">
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@500;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Apply the saved theme before the page paints to avoid a flash of the wrong theme.
+    (function () {
+      // Moonlit night is the default look; the toggle switches to daytime.
+      var saved = localStorage.getItem("theme") || "dark";
+      document.documentElement.setAttribute("data-theme", saved);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Decorative falling leaves (purely visual) -->
+  <div class="leaves" aria-hidden="true">
+    <span class="leaf"></span><span class="leaf"></span><span class="leaf"></span>
+    <span class="leaf"></span><span class="leaf"></span><span class="leaf"></span>
+    <span class="leaf"></span><span class="leaf"></span>
+  </div>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="#home" id="brand"></a>
+
+      <button class="nav-toggle" id="navToggle" type="button"
+              aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a class="nav-link" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+            <span class="theme-icon" aria-hidden="true">☀️</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Loading and error states -->
+  <div class="status" id="loading" role="status" aria-live="polite">
+    <span class="spinner" aria-hidden="true"><span class="spinner-leaf"></span></span>
+    <p>Loading portfolio…</p>
+  </div>
+
+  <div class="status status-error" id="error" role="alert" hidden>
+    <h2>Unable to load portfolio</h2>
+    <p id="errorMessage"></p>
+    <button class="btn btn-primary" id="retryBtn" type="button">Try again</button>
+  </div>
+
+  <main id="main" hidden>
+    <section class="hero" id="home" aria-labelledby="heroName">
+      <!-- Background illustration is set in CSS; stars and fireflies appear at night -->
+      <div class="sky" aria-hidden="true">
+        <span class="stars"></span>
+        <span class="firefly"></span><span class="firefly"></span><span class="firefly"></span>
+        <span class="firefly"></span><span class="firefly"></span>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-greeting" id="heroGreeting"></p>
+          <h1 id="heroName"></h1>
+          <p class="hero-role" id="heroRole"></p>
+          <p class="hero-tagline" id="heroTagline"></p>
+          <div class="hero-actions" id="heroActions"></div>
+        </div>
+        <figure class="hero-photo">
+          <img id="heroImage" src="" alt="" width="320" height="320">
+        </figure>
+      </div>
+      <!-- Decorative out-of-focus glows in front of the scene (3D depth) -->
+      <div class="foreground" aria-hidden="true">
+        <span class="bokeh"></span><span class="bokeh"></span>
+        <span class="bokeh"></span><span class="bokeh"></span>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <h2 class="section-title" id="aboutTitle">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text" id="aboutText"></div>
+          <aside class="about-facts" aria-label="Quick facts">
+            <h3>Interests</h3>
+            <ul class="tag-list" id="aboutInterests"></ul>
+            <h3>Goals</h3>
+            <ul class="goal-list" id="aboutGoals"></ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills" aria-labelledby="skillsTitle">
+      <div class="container">
+        <h2 class="section-title" id="skillsTitle">Skills</h2>
+        <div class="skills-grid" id="skillsList"></div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projectsTitle">
+      <div class="container">
+        <h2 class="section-title" id="projectsTitle">Projects</h2>
+
+        <div class="project-tools">
+          <label class="search-label" for="projectSearch">
+            <span class="visually-hidden">Search projects</span>
+            <input type="search" id="projectSearch" placeholder="Search projects…" autocomplete="off">
+          </label>
+          <div class="filter-group" id="projectFilters" role="group" aria-label="Filter projects by technology"></div>
+        </div>
+
+        <p class="project-count" id="projectCount" aria-live="polite"></p>
+        <div class="projects-grid" id="projectsList"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="education" aria-labelledby="educationTitle">
+      <div class="container">
+        <h2 class="section-title" id="educationTitle">Education</h2>
+        <ol class="timeline" id="educationList"></ol>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contactTitle">
+      <div class="container contact-inner">
+        <h2 class="section-title" id="contactTitle">Contact</h2>
+        <p class="contact-intro" id="contactMessage"></p>
+        <div class="contact-email">
+          <a class="btn btn-primary" id="contactEmail" href="#"></a>
+          <button class="btn btn-outline" id="copyEmailBtn" type="button">Copy email</button>
+        </div>
+        <p class="copy-feedback" id="copyFeedback" aria-live="polite"></p>
+        <ul class="social-list" id="socialList"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footerText"></p>
+      <ul class="footer-social" id="footerSocial"></ul>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

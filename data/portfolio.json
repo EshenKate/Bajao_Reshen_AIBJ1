@@ -1,0 +1,168 @@
+{
+  "personalInfo": {
+    "name": "Reshen Kate B. Bajao",
+    "shortName": "Reshen Kate",
+    "greeting": "Hi, I'm",
+    "title": "IT Student & Aspiring Web Developer",
+    "tagline": "I build clean, responsive websites and enjoy turning ideas into working applications.",
+    "profileImage": "images/profile.jpg",
+    "profileImageAlt": "Portrait photo of Reshen Kate B. Bajao smiling, with long dark hair, wearing a cream lace off-shoulder top",
+    "location": "Philippines",
+    "email": "reshenbajao4@gmail.com",
+    "cta": [
+      {
+        "label": "View My Projects",
+        "link": "#projects",
+        "style": "primary"
+      },
+      {
+        "label": "Contact Me",
+        "link": "#contact",
+        "style": "outline"
+      }
+    ]
+  },
+  "about": {
+    "paragraphs": [
+      "I am an Information Technology student who enjoys learning how websites and applications are built from the ground up. My coursework has introduced me to programming, databases, networking, and web development.",
+      "Outside of class I practice by building small projects, following tutorials, and experimenting with new tools. I like understanding why code works, not just that it works.",
+      "Right now I am focusing on front-end development with HTML, CSS, and JavaScript, and I am starting to explore back-end development and frameworks."
+    ],
+    "interests": [
+      "Web Development",
+      "UI Design",
+      "Open Source",
+      "Gaming",
+      "Music"
+    ],
+    "goals": [
+      "Graduate with a strong foundation in software development",
+      "Build and deploy at least one full-stack application",
+      "Land an internship as a junior web developer"
+    ]
+  },
+  "skills": [
+    {
+      "category": "Front-End",
+      "icon": "🎨",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Responsive Design",
+        "React (basics)"
+      ]
+    },
+    {
+      "category": "Programming & Data",
+      "icon": "💻",
+      "items": [
+        "Python",
+        "Java",
+        "SQL",
+        "JSON"
+      ]
+    },
+    {
+      "category": "Tools",
+      "icon": "🛠️",
+      "items": [
+        "Git & GitHub",
+        "VS Code",
+        "GitHub Pages",
+        "Figma"
+      ]
+    },
+    {
+      "category": "Soft Skills",
+      "icon": "🤝",
+      "items": [
+        "Teamwork",
+        "Problem Solving",
+        "Communication",
+        "Time Management"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "LifeStream Blood Bank System",
+      "description": "A blood donation and blood bank management system with a mobile app for donors and an admin website. Donors answer a yes/no pre-selection questionnaire, find nearby centres and book donations. Admins track inventory with FIFO and 42-day expiry, handle blood requests, and see a rule-based donor matching table. An AI service writes friendly eligibility summaries.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Illustration of the LifeStream admin dashboard showing blood stock tiles for each blood type, with O- flagged as low stock",
+      "technologies": [
+        "React Native",
+        "JavaScript",
+        "Laravel",
+        "Python",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "link": "https://github.com/EshenKate",
+      "linkLabel": "View on GitHub"
+    },
+    {
+      "title": "QR Code Attendance System",
+      "description": "A web app that records attendance by scanning QR codes that hold a person's position and name. Each scan is saved as a Time In or Time Out in a PostgreSQL database, and the app blocks double time-ins, time-outs with no time-in, and badly formatted codes. Records are shown in a table and are also available as JSON.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Illustration of the QR attendance app: a QR code in a scanner frame with Time In and Time Out buttons, next to a table of attendance records",
+      "technologies": [
+        "Python",
+        "Flask",
+        "PostgreSQL",
+        "SQLAlchemy"
+      ],
+      "link": "https://github.com/EshenKate",
+      "linkLabel": "View on GitHub"
+    },
+    {
+      "title": "ITE 10 Lessons Website",
+      "description": "A multi-page website I made for ITE 10 to summarize four course topics: the Internet and the World Wide Web, computer security, enterprise computing, and cloud computing. Each topic page has its own summary, sections and a takeaway, linked by a shared navigation bar, plus an About the Author page. Built with plain HTML and CSS over a painted forest background.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Illustration of the ITE 10 lessons website: a dark page with a navigation bar, the title Lessons in ITE 10 in a green-bordered box, and four topic boxes for the Internet, security, enterprise and cloud",
+      "technologies": [
+        "HTML",
+        "CSS"
+      ],
+      "link": "https://github.com/EshenKate",
+      "linkLabel": "View on GitHub"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "years": "2024 – Present",
+      "description": "Coursework includes web systems and technologies, programming, data structures, database management, and networking."
+    },
+    {
+      "institution": "Agusan National High School",
+      "program": "Senior High School – STEM Strand",
+      "years": "2022 – 2024",
+      "description": "Completed senior high school with an introduction to programming and computer systems."
+    }
+  ],
+  "contact": {
+    "message": "I'm open to internship opportunities, collaborations, and questions about my projects. Feel free to reach out!"
+  },
+  "socialLinks": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/EshenKate",
+      "icon": "🐙"
+    },
+    {
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/in/reshen-kate-bajao-a052732b6",
+      "icon": "💼"
+    },
+    {
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/reshen.kate.9",
+      "icon": "📘"
+    }
+  ],
+  "footer": {
+    "text": "IT 110 – Section AIBJ1. Built with HTML, CSS, JavaScript & JSON."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "msedge",
+      "request": "launch",
+      "name": "Open portfolio (run a local server on port 8000 first)",
+      "url": "http://localhost:8000/"
+    }
+  ]
+}
